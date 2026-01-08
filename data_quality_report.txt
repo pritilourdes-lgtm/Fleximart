@@ -1,0 +1,36 @@
+======================================================================
+FLEXIMART ETL PIPELINE - DATA QUALITY REPORT
+======================================================================
+Generated: 2026-01-08 22:19:59
+
+
+CUSTOMERS TABLE
+--------------------------------------------------
+Records Processed: 26
+Duplicates Removed: 1
+Missing Emails: 5
+Phone Standardized: 20
+Dates Fixed: 20
+Records Loaded: 20
+
+PRODUCTS TABLE
+--------------------------------------------------
+Records Processed: 20
+Duplicates Removed: 0
+Missing Prices: 3
+Missing Stock: 1
+Categories Standardized: 17
+Records Loaded: 17
+
+SALES TABLE
+--------------------------------------------------
+Records Processed: 41
+Duplicates Removed: 1
+Missing Customer Ids: 3
+Missing Product Ids: 2
+Dates Fixed: 35
+Records Loaded: 25
+
+======================================================================
+ETL PIPELINE COMPLETED SUCCESSFULLY
+======================================================================
